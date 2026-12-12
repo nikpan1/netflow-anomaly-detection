@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="307" viewBox="0 0 1000 307" role="img">
-<title>Fałszywe alarmy RP1 w godzinach UTC</title>
+<title>Hourly false alarms for RP1 (UTC)</title>
 <desc>00 UTC — 0, 01 UTC — 0, 02 UTC — 0, 03 UTC — 9, 04 UTC — 0, 05 UTC — 1, 06 UTC — 0, 07 UTC — 12, 08 UTC — 0, 09 UTC — 0, 10 UTC — 0, 11 UTC — 14, 12 UTC — 22, 13 UTC — 0, 14 UTC — 24, 15 UTC — 3, 16 UTC — 0, 17 UTC — 1, 18 UTC — 0, 19 UTC — 0, 20 UTC — 0, 21 UTC — 0, 22 UTC — 0, 23 UTC — 0</desc>
 <rect width="1000" height="307" rx="14" fill="#F2F6FB"/>
 <g font-family="DejaVu Sans, sans-serif" fill="#142F4B">
-<text x="30" y="38" font-size="21" font-weight="bold">Fałszywe alarmy w pięciu sieciach</text>
-<text x="966" y="38" text-anchor="end" font-size="17">12.03.2025 · UTC</text>
+<text x="30" y="38" font-size="21" font-weight="bold">False alarms across five networks</text>
+<text x="966" y="38" text-anchor="end" font-size="17">2025-03-12 · UTC</text>
 <path d="M56 254H968" stroke="#CEDBE6"/>
 <text x="44" y="259" font-size="15" text-anchor="end">0</text>
 <path d="M56 219H968" stroke="#B54323" stroke-dasharray="6 5" stroke-width="2"/>

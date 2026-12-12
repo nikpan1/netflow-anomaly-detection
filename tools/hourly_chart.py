@@ -18,17 +18,17 @@ def hourly_counts():
     record = json.loads((ROOT / "report/pomiary.json").read_text(encoding="utf-8"))["RP1"]
     if time.dt.date.nunique() != 1 or (counts.sum(), counts.max()) != (record["fp"], record["fixed"]):
         raise ValueError("Wyniki nie zgadzają się z pomiarem RP1.")
-    return counts, time.min().strftime("%d.%m.%Y")
+    return counts, time.min().strftime("%Y-%m-%d")
 
 
 def chart(counts, day):
     parts = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="307" viewBox="0 0 1000 307" role="img">',
-        '<title>Fałszywe alarmy RP1 w godzinach UTC</title>',
+        '<title>Hourly false alarms for RP1 (UTC)</title>',
         '<desc>' + ', '.join(f'{h:02d} UTC — {n}' for h, n in counts.items()) + '</desc>',
         '<rect width="1000" height="307" rx="14" fill="#F2F6FB"/>',
         '<g font-family="DejaVu Sans, sans-serif" fill="#142F4B">',
-        '<text x="30" y="38" font-size="21" font-weight="bold">Fałszywe alarmy w pięciu sieciach</text>',
+        '<text x="30" y="38" font-size="21" font-weight="bold">False alarms across five networks</text>',
         f'<text x="966" y="38" text-anchor="end" font-size="17">{day} · UTC</text>',
     ]
     baseline = 254
