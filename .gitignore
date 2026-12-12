@@ -1,0 +1,23 @@
+# Python and Jupyter
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Local runs
+/predictions.csv
+/metrics.json
+/model_retrained.pkl
+/model_notebook.pkl
+/train.csv.gz
+/test.csv.gz
+/materials/model.pkl
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
