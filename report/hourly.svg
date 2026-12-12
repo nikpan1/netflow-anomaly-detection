@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="307" viewBox="0 0 1000 307" role="img">
+<title>Fałszywe alarmy RP1 w godzinach UTC</title>
+<desc>00 UTC — 0, 01 UTC — 0, 02 UTC — 0, 03 UTC — 9, 04 UTC — 0, 05 UTC — 1, 06 UTC — 0, 07 UTC — 12, 08 UTC — 0, 09 UTC — 0, 10 UTC — 0, 11 UTC — 14, 12 UTC — 22, 13 UTC — 0, 14 UTC — 24, 15 UTC — 3, 16 UTC — 0, 17 UTC — 1, 18 UTC — 0, 19 UTC — 0, 20 UTC — 0, 21 UTC — 0, 22 UTC — 0, 23 UTC — 0</desc>
+<rect width="1000" height="307" rx="14" fill="#F2F6FB"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#142F4B">
+<text x="30" y="38" font-size="21" font-weight="bold">Fałszywe alarmy w pięciu sieciach</text>
+<text x="966" y="38" text-anchor="end" font-size="17">12.03.2025 · UTC</text>
+<path d="M56 254H968" stroke="#CEDBE6"/>
+<text x="44" y="259" font-size="15" text-anchor="end">0</text>
+<path d="M56 219H968" stroke="#B54323" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="44" y="224" font-size="15" text-anchor="end">5</text>
+<path d="M56 184H968" stroke="#CEDBE6"/>
+<text x="44" y="189" font-size="15" text-anchor="end">10</text>
+<path d="M56 149H968" stroke="#CEDBE6"/>
+<text x="44" y="154" font-size="15" text-anchor="end">15</text>
+<path d="M56 114H968" stroke="#CEDBE6"/>
+<text x="44" y="119" font-size="15" text-anchor="end">20</text>
+<path d="M56 79H968" stroke="#CEDBE6"/>
+<text x="44" y="84" font-size="15" text-anchor="end">25</text>
+<text x="75" y="281" font-size="15" text-anchor="middle">00</text>
+<text x="113" y="281" font-size="15" text-anchor="middle">01</text>
+<text x="151" y="281" font-size="15" text-anchor="middle">02</text>
+<text x="189" y="281" font-size="15" text-anchor="middle">03</text>
+<rect x="177" y="191" width="24" height="63" rx="3" fill="#08786F"/>
+<text x="189" y="183" font-weight="bold" font-size="16" text-anchor="middle">9</text>
+<text x="227" y="281" font-size="15" text-anchor="middle">04</text>
+<text x="265" y="281" font-size="15" text-anchor="middle">05</text>
+<rect x="253" y="247" width="24" height="7" rx="3" fill="#08786F"/>
+<text x="265" y="238" font-weight="bold" font-size="16" text-anchor="middle">1</text>
+<text x="303" y="281" font-size="15" text-anchor="middle">06</text>
+<text x="341" y="281" font-size="15" text-anchor="middle">07</text>
+<rect x="329" y="170" width="24" height="84" rx="3" fill="#08786F"/>
+<text x="341" y="162" font-weight="bold" font-size="16" text-anchor="middle">12</text>
+<text x="379" y="281" font-size="15" text-anchor="middle">08</text>
+<text x="417" y="281" font-size="15" text-anchor="middle">09</text>
+<text x="455" y="281" font-size="15" text-anchor="middle">10</text>
+<text x="493" y="281" font-size="15" text-anchor="middle">11</text>
+<rect x="481" y="156" width="24" height="98" rx="3" fill="#08786F"/>
+<text x="493" y="148" font-weight="bold" font-size="16" text-anchor="middle">14</text>
+<text x="531" y="281" font-size="15" text-anchor="middle">12</text>
+<rect x="519" y="100" width="24" height="154" rx="3" fill="#08786F"/>
+<text x="531" y="92" font-weight="bold" font-size="16" text-anchor="middle">22</text>
+<text x="569" y="281" font-size="15" text-anchor="middle">13</text>
+<text x="607" y="281" font-size="15" text-anchor="middle">14</text>
+<rect x="595" y="86" width="24" height="168" rx="3" fill="#08786F"/>
+<text x="607" y="78" font-weight="bold" font-size="16" text-anchor="middle">24</text>
+<text x="645" y="281" font-size="15" text-anchor="middle">15</text>
+<rect x="633" y="233" width="24" height="21" rx="3" fill="#08786F"/>
+<text x="645" y="209" font-weight="bold" font-size="16" text-anchor="middle">3</text>
+<text x="683" y="281" font-size="15" text-anchor="middle">16</text>
+<text x="721" y="281" font-size="15" text-anchor="middle">17</text>
+<rect x="709" y="247" width="24" height="7" rx="3" fill="#08786F"/>
+<text x="721" y="238" font-weight="bold" font-size="16" text-anchor="middle">1</text>
+<text x="759" y="281" font-size="15" text-anchor="middle">18</text>
+<text x="797" y="281" font-size="15" text-anchor="middle">19</text>
+<text x="835" y="281" font-size="15" text-anchor="middle">20</text>
+<text x="873" y="281" font-size="15" text-anchor="middle">21</text>
+<text x="911" y="281" font-size="15" text-anchor="middle">22</text>
+<text x="949" y="281" font-size="15" text-anchor="middle">23</text>
+</g></svg>
