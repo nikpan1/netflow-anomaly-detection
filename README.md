@@ -4,9 +4,36 @@
 
 [Explore the notebook](detector_notebook.ipynb) · [Read the report in Polish](report/RAPORT.md) · [Compare 10 models](report/pomiary.json) · [Download the project and trained model](https://github.com/nikpan1/netflow-anomaly-detection/raw/refs/heads/master/NetFlow_Nikodem_Panknin.zip)
 
-RP1 learns normal traffic patterns for each network from unlabeled flows. It compares each new flow with 48 histograms and raises an alert when the average of the five highest scores exceeds the calibrated threshold.
+### How RP1 works
 
-![RP1 combines 17 flow features and 5 one-minute aggregates into 48 random projections. For test flow 6,421, the five highest scores average 15.12, above the 12.19 alert threshold.](report/rp1-flow.svg)
+RP1 learns a separate set of histograms for each network from unlabeled traffic. Rare combinations of features receive higher scores.
+
+```mermaid
+flowchart LR
+    flow["17 flow<br/>features"] --> project
+    window["5 one-minute<br/>aggregates"] --> project
+    project("48 projections<br/>3 features each") --> hist("Score rarity<br/>with learned<br/>histograms")
+    hist --> risk("Mean of the<br/>top 5 scores")
+    risk --> check{"Above<br/>threshold?"}
+    check -->|Yes| alert(["1 · Alert"])
+    check -->|No| pass(["0 · No alert"])
+
+    classDef input fill:#E8F1FF,stroke:#4575BE,color:#15396B
+    classDef transform fill:#DDF7F1,stroke:#198576,color:#0B5049
+    classDef score fill:#173B56,stroke:#5396B7,color:#FFFFFF
+    classDef decision fill:#FFF1CF,stroke:#BF8319,color:#6C4306
+    classDef alarm fill:#FFE6DE,stroke:#CE5538,color:#8C2B16,stroke-width:2px
+    classDef normal fill:#ECF2F7,stroke:#70889D,color:#263F54
+    class flow,window input
+    class project,hist transform
+    class risk score
+    class check decision
+    class alert alarm
+    class pass normal
+    linkStyle default stroke:#758EA4,stroke-width:1.6px
+```
+
+*Test flow #6,421 scored **15.12**, above the calibrated threshold of **12.19**, so RP1 raised an alert.*
 
 ### Test results
 
