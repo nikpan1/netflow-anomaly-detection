@@ -4,7 +4,11 @@
 
 [Explore the notebook](detector_notebook.ipynb) · [Read the report in Polish](report/RAPORT.md) · [Compare 10 models](report/pomiary.json) · [Download the project and trained model](https://github.com/nikpan1/netflow-anomaly-detection/raw/refs/heads/master/NetFlow_Nikodem_Panknin.zip)
 
-RP1 uses random projection histograms to learn what normal traffic looks like on each network. It flags flows that fall into rarely observed ranges. Training requires no labels.
+RP1 learns normal traffic patterns for each network from unlabeled flows. It compares each new flow with 48 histograms and raises an alert when the average of the five highest scores exceeds the calibrated threshold.
+
+![RP1 combines 17 flow features and 5 one-minute aggregates into 48 random projections. For test flow 6,421, the five highest scores average 15.12, above the 12.19 alert threshold.](report/rp1-flow.svg)
+
+### Test results
 
 Across **515,018 flows**, RP1 detected **22 of 30 network–attack phase pairs** with **86 false alarms**. The Isolation Forest baseline detected 19 pairs with 608 false alarms.
 
