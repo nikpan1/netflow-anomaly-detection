@@ -1,0 +1,3262 @@
+{
+  "IF": {
+    "rows": 515018,
+    "attacks": 290451,
+    "alarms": 275211,
+    "hours": 23.99942352778382,
+    "fp": 608,
+    "fp_h": 25.333941846400034,
+    "mean_network": 5.066788369280006,
+    "fpr": 0.0027074325257050234,
+    "precision": 0.9977907859787581,
+    "recall": 0.9454365796640397,
+    "fixed": 170,
+    "rolling": 178,
+    "detected": 19,
+    "total": 30,
+    "networks": {
+      "siec_01": {
+        "fp": 37,
+        "fp_h": 1.5417036978894758
+      },
+      "siec_04": {
+        "fp": 229,
+        "fp_h": 9.54189585991054
+      },
+      "siec_05": {
+        "fp": 45,
+        "fp_h": 1.8750450379736867
+      },
+      "siec_07": {
+        "fp": 201,
+        "fp_h": 8.375201169615801
+      },
+      "siec_08": {
+        "fp": 96,
+        "fp_h": 4.000096081010532
+      }
+    },
+    "phases": {
+      "dns_brute_force": {
+        "detected": 5,
+        "total": 5
+      },
+      "dns_exfiltration": {
+        "detected": 0,
+        "total": 1
+      },
+      "host_discovery": {
+        "detected": 5,
+        "total": 5
+      },
+      "online_cracking": {
+        "detected": 2,
+        "total": 4
+      },
+      "service_scan": {
+        "detected": 5,
+        "total": 5
+      },
+      "web_scan": {
+        "detected": 2,
+        "total": 5
+      },
+      "webshell": {
+        "detected": 0,
+        "total": 5
+      }
+    },
+    "pairs": [
+      {
+        "network": "siec_01",
+        "phase": "dns_brute_force",
+        "flows": 1192,
+        "alarms": 1192,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "host_discovery",
+        "flows": 32852,
+        "alarms": 32765,
+        "recall": 0.99735175940582,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "online_cracking",
+        "flows": 38,
+        "alarms": 1,
+        "recall": 0.02631578947368421,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "service_scan",
+        "flows": 9074,
+        "alarms": 9032,
+        "recall": 0.9953713907868635,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "web_scan",
+        "flows": 4319,
+        "alarms": 8,
+        "recall": 0.0018522806205140078,
+        "detected": false
+      },
+      {
+        "network": "siec_01",
+        "phase": "webshell",
+        "flows": 15,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_04",
+        "phase": "dns_brute_force",
+        "flows": 3239,
+        "alarms": 3239,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "host_discovery",
+        "flows": 67547,
+        "alarms": 65763,
+        "recall": 0.9735887604186715,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "service_scan",
+        "flows": 6800,
+        "alarms": 6789,
+        "recall": 0.9983823529411765,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "web_scan",
+        "flows": 9090,
+        "alarms": 1058,
+        "recall": 0.11639163916391639,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "webshell",
+        "flows": 20,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "dns_brute_force",
+        "flows": 320,
+        "alarms": 313,
+        "recall": 0.978125,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "host_discovery",
+        "flows": 1045,
+        "alarms": 984,
+        "recall": 0.9416267942583733,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "online_cracking",
+        "flows": 121,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "service_scan",
+        "flows": 3083,
+        "alarms": 3066,
+        "recall": 0.9944858903665261,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "web_scan",
+        "flows": 90,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "webshell",
+        "flows": 31,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "dns_brute_force",
+        "flows": 689,
+        "alarms": 689,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "host_discovery",
+        "flows": 1008,
+        "alarms": 1004,
+        "recall": 0.996031746031746,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "online_cracking",
+        "flows": 54,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "service_scan",
+        "flows": 432,
+        "alarms": 432,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "web_scan",
+        "flows": 60,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "webshell",
+        "flows": 9,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "dns_brute_force",
+        "flows": 814,
+        "alarms": 814,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "dns_exfiltration",
+        "flows": 941,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "host_discovery",
+        "flows": 131076,
+        "alarms": 131068,
+        "recall": 0.9999389667063383,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "online_cracking",
+        "flows": 6,
+        "alarms": 2,
+        "recall": 0.3333333333333333,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "service_scan",
+        "flows": 16363,
+        "alarms": 16328,
+        "recall": 0.9978610279288639,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "web_scan",
+        "flows": 91,
+        "alarms": 56,
+        "recall": 0.6153846153846154,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "webshell",
+        "flows": 32,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      }
+    ],
+    "seconds": [
+      5.096840731000015,
+      5.042295935999988,
+      4.880045605999953
+    ],
+    "median": 5.042295935999988,
+    "algorithm": "original notebook cells 1,3,5,7,9,12",
+    "estimators": 200,
+    "max_samples": 2048,
+    "sample": 150000,
+    "seed": 0,
+    "threshold": 0.6489477211678838,
+    "calibration": "q.999 train",
+    "sha256": "a9a18909a02c8b5c2a09e91271ef0a9629e828987d1234f0565d834d909c78e2",
+    "bytes": 14484025
+  },
+  "IFcal": {
+    "rows": 515018,
+    "attacks": 290451,
+    "alarms": 37215,
+    "hours": 23.99942352778382,
+    "fp": 36,
+    "fp_h": 1.5000360303789493,
+    "mean_network": 0.30000720607578985,
+    "fpr": 0.00016030850481148166,
+    "precision": 0.9990326481257558,
+    "recall": 0.12800437939618042,
+    "fixed": 7,
+    "rolling": 9,
+    "detected": 10,
+    "total": 30,
+    "networks": {
+      "siec_01": {
+        "fp": 10,
+        "fp_h": 0.4166766751052637
+      },
+      "siec_04": {
+        "fp": 6,
+        "fp_h": 0.25000600506315823
+      },
+      "siec_05": {
+        "fp": 2,
+        "fp_h": 0.08333533502105274
+      },
+      "siec_07": {
+        "fp": 9,
+        "fp_h": 0.3750090075947373
+      },
+      "siec_08": {
+        "fp": 9,
+        "fp_h": 0.3750090075947373
+      }
+    },
+    "phases": {
+      "dns_brute_force": {
+        "detected": 5,
+        "total": 5
+      },
+      "dns_exfiltration": {
+        "detected": 0,
+        "total": 1
+      },
+      "host_discovery": {
+        "detected": 0,
+        "total": 5
+      },
+      "online_cracking": {
+        "detected": 0,
+        "total": 4
+      },
+      "service_scan": {
+        "detected": 5,
+        "total": 5
+      },
+      "web_scan": {
+        "detected": 0,
+        "total": 5
+      },
+      "webshell": {
+        "detected": 0,
+        "total": 5
+      }
+    },
+    "pairs": [
+      {
+        "network": "siec_01",
+        "phase": "dns_brute_force",
+        "flows": 1192,
+        "alarms": 1036,
+        "recall": 0.8691275167785235,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "host_discovery",
+        "flows": 32852,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_01",
+        "phase": "online_cracking",
+        "flows": 38,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_01",
+        "phase": "service_scan",
+        "flows": 9074,
+        "alarms": 7300,
+        "recall": 0.8044963632356182,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "web_scan",
+        "flows": 4319,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_01",
+        "phase": "webshell",
+        "flows": 15,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_04",
+        "phase": "dns_brute_force",
+        "flows": 3239,
+        "alarms": 3043,
+        "recall": 0.9394874961407842,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "host_discovery",
+        "flows": 67547,
+        "alarms": 1,
+        "recall": 1.4804506491776096e-05,
+        "detected": false
+      },
+      {
+        "network": "siec_04",
+        "phase": "service_scan",
+        "flows": 6800,
+        "alarms": 6003,
+        "recall": 0.8827941176470588,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "web_scan",
+        "flows": 9090,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_04",
+        "phase": "webshell",
+        "flows": 20,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "dns_brute_force",
+        "flows": 320,
+        "alarms": 228,
+        "recall": 0.7125,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "host_discovery",
+        "flows": 1045,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "online_cracking",
+        "flows": 121,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "service_scan",
+        "flows": 3083,
+        "alarms": 2426,
+        "recall": 0.7868958806357444,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "web_scan",
+        "flows": 90,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "webshell",
+        "flows": 31,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "dns_brute_force",
+        "flows": 689,
+        "alarms": 570,
+        "recall": 0.8272859216255443,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "host_discovery",
+        "flows": 1008,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "online_cracking",
+        "flows": 54,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "service_scan",
+        "flows": 432,
+        "alarms": 328,
+        "recall": 0.7592592592592593,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "web_scan",
+        "flows": 60,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "webshell",
+        "flows": 9,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "dns_brute_force",
+        "flows": 814,
+        "alarms": 679,
+        "recall": 0.8341523341523341,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "dns_exfiltration",
+        "flows": 941,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "host_discovery",
+        "flows": 131076,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "online_cracking",
+        "flows": 6,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "service_scan",
+        "flows": 16363,
+        "alarms": 15565,
+        "recall": 0.951231436778097,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "web_scan",
+        "flows": 91,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "webshell",
+        "flows": 32,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      }
+    ],
+    "seconds": [
+      4.880436680999992,
+      5.112520764999999,
+      5.582848931000001
+    ],
+    "median": 5.112520764999999,
+    "algorithm": "chronological IF",
+    "estimators": 200,
+    "max_samples": 2048,
+    "sample": 150000,
+    "seed": 0,
+    "threshold": 0.7034962659282056,
+    "calibration": "48/day",
+    "sha256": "44765fa83935c8db90617370d34b82147500823b5c337d5bbe91a69f72d1607e",
+    "bytes": 14042267
+  },
+  "RP": {
+    "rows": 515018,
+    "attacks": 290451,
+    "alarms": 95185,
+    "hours": 23.99942352778382,
+    "fp": 100,
+    "fp_h": 4.166766751052637,
+    "mean_network": 0.8333533502105274,
+    "fpr": 0.0004453014022541157,
+    "precision": 0.9989494142984714,
+    "recall": 0.3273701932511852,
+    "fixed": 24,
+    "rolling": 35,
+    "detected": 22,
+    "total": 30,
+    "networks": {
+      "siec_01": {
+        "fp": 27,
+        "fp_h": 1.125027022784212
+      },
+      "siec_04": {
+        "fp": 14,
+        "fp_h": 0.5833473451473692
+      },
+      "siec_05": {
+        "fp": 15,
+        "fp_h": 0.6250150126578956
+      },
+      "siec_07": {
+        "fp": 32,
+        "fp_h": 1.3333653603368438
+      },
+      "siec_08": {
+        "fp": 12,
+        "fp_h": 0.5000120101263165
+      }
+    },
+    "phases": {
+      "dns_brute_force": {
+        "detected": 5,
+        "total": 5
+      },
+      "dns_exfiltration": {
+        "detected": 0,
+        "total": 1
+      },
+      "host_discovery": {
+        "detected": 5,
+        "total": 5
+      },
+      "online_cracking": {
+        "detected": 4,
+        "total": 4
+      },
+      "service_scan": {
+        "detected": 5,
+        "total": 5
+      },
+      "web_scan": {
+        "detected": 3,
+        "total": 5
+      },
+      "webshell": {
+        "detected": 0,
+        "total": 5
+      }
+    },
+    "pairs": [
+      {
+        "network": "siec_01",
+        "phase": "dns_brute_force",
+        "flows": 1192,
+        "alarms": 1192,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "host_discovery",
+        "flows": 32852,
+        "alarms": 16907,
+        "recall": 0.5146414221356386,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "online_cracking",
+        "flows": 38,
+        "alarms": 2,
+        "recall": 0.05263157894736842,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "service_scan",
+        "flows": 9074,
+        "alarms": 9074,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "web_scan",
+        "flows": 4319,
+        "alarms": 12,
+        "recall": 0.0027784209307710117,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "webshell",
+        "flows": 15,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_04",
+        "phase": "dns_brute_force",
+        "flows": 3239,
+        "alarms": 3239,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "host_discovery",
+        "flows": 67547,
+        "alarms": 30414,
+        "recall": 0.4502642604408782,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "service_scan",
+        "flows": 6800,
+        "alarms": 6800,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "web_scan",
+        "flows": 9090,
+        "alarms": 268,
+        "recall": 0.029482948294829482,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "webshell",
+        "flows": 20,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "dns_brute_force",
+        "flows": 320,
+        "alarms": 320,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "host_discovery",
+        "flows": 1045,
+        "alarms": 984,
+        "recall": 0.9416267942583733,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "online_cracking",
+        "flows": 121,
+        "alarms": 2,
+        "recall": 0.01652892561983471,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "service_scan",
+        "flows": 3083,
+        "alarms": 3083,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "web_scan",
+        "flows": 90,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "webshell",
+        "flows": 31,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "dns_brute_force",
+        "flows": 689,
+        "alarms": 689,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "host_discovery",
+        "flows": 1008,
+        "alarms": 1008,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "online_cracking",
+        "flows": 54,
+        "alarms": 2,
+        "recall": 0.037037037037037035,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "service_scan",
+        "flows": 432,
+        "alarms": 432,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "web_scan",
+        "flows": 60,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "webshell",
+        "flows": 9,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "dns_brute_force",
+        "flows": 814,
+        "alarms": 814,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "dns_exfiltration",
+        "flows": 941,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "host_discovery",
+        "flows": 131076,
+        "alarms": 3418,
+        "recall": 0.0260764747169581,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "online_cracking",
+        "flows": 6,
+        "alarms": 2,
+        "recall": 0.3333333333333333,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "service_scan",
+        "flows": 16363,
+        "alarms": 16363,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "web_scan",
+        "flows": 91,
+        "alarms": 60,
+        "recall": 0.6593406593406593,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "webshell",
+        "flows": 32,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      }
+    ],
+    "seconds": [
+      3.5217091229999937,
+      3.029102277999982,
+      2.864782402000003
+    ],
+    "median": 3.029102277999982,
+    "variant": "RP",
+    "alarms_per_hour": 2,
+    "threshold": 11.869518025999948,
+    "calibration_alarms": 48,
+    "n_fit": 1240242,
+    "n_cal": 424527,
+    "seed": 481,
+    "sha256": "49151b4af0302d52240f010f8451017c4f193b2c3ee471c6443223d771f796bc",
+    "bytes": 1028764,
+    "source_sha256": "d288f6c1e3083ffcbc1dde1fa780dd51bc2ae4b37d4376e052446e5cee9b9452"
+  },
+  "RP1": {
+    "rows": 515018,
+    "attacks": 290451,
+    "alarms": 95168,
+    "hours": 23.99942352778382,
+    "fp": 86,
+    "fp_h": 3.5834194059052678,
+    "mean_network": 0.7166838811810535,
+    "fpr": 0.0003829592059385395,
+    "precision": 0.9990963349024883,
+    "recall": 0.32735986448660875,
+    "fixed": 24,
+    "rolling": 31,
+    "detected": 22,
+    "total": 30,
+    "networks": {
+      "siec_01": {
+        "fp": 25,
+        "fp_h": 1.0416916877631592
+      },
+      "siec_04": {
+        "fp": 12,
+        "fp_h": 0.5000120101263165
+      },
+      "siec_05": {
+        "fp": 10,
+        "fp_h": 0.4166766751052637
+      },
+      "siec_07": {
+        "fp": 30,
+        "fp_h": 1.2500300253157912
+      },
+      "siec_08": {
+        "fp": 9,
+        "fp_h": 0.3750090075947373
+      }
+    },
+    "phases": {
+      "dns_brute_force": {
+        "detected": 5,
+        "total": 5
+      },
+      "dns_exfiltration": {
+        "detected": 0,
+        "total": 1
+      },
+      "host_discovery": {
+        "detected": 5,
+        "total": 5
+      },
+      "online_cracking": {
+        "detected": 4,
+        "total": 4
+      },
+      "service_scan": {
+        "detected": 5,
+        "total": 5
+      },
+      "web_scan": {
+        "detected": 3,
+        "total": 5
+      },
+      "webshell": {
+        "detected": 0,
+        "total": 5
+      }
+    },
+    "pairs": [
+      {
+        "network": "siec_01",
+        "phase": "dns_brute_force",
+        "flows": 1192,
+        "alarms": 1192,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "host_discovery",
+        "flows": 32852,
+        "alarms": 16907,
+        "recall": 0.5146414221356386,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "online_cracking",
+        "flows": 38,
+        "alarms": 2,
+        "recall": 0.05263157894736842,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "service_scan",
+        "flows": 9074,
+        "alarms": 9074,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "web_scan",
+        "flows": 4319,
+        "alarms": 12,
+        "recall": 0.0027784209307710117,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "webshell",
+        "flows": 15,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_04",
+        "phase": "dns_brute_force",
+        "flows": 3239,
+        "alarms": 3239,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "host_discovery",
+        "flows": 67547,
+        "alarms": 30414,
+        "recall": 0.4502642604408782,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "service_scan",
+        "flows": 6800,
+        "alarms": 6800,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "web_scan",
+        "flows": 9090,
+        "alarms": 268,
+        "recall": 0.029482948294829482,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "webshell",
+        "flows": 20,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "dns_brute_force",
+        "flows": 320,
+        "alarms": 320,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "host_discovery",
+        "flows": 1045,
+        "alarms": 984,
+        "recall": 0.9416267942583733,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "online_cracking",
+        "flows": 121,
+        "alarms": 1,
+        "recall": 0.008264462809917356,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "service_scan",
+        "flows": 3083,
+        "alarms": 3083,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "web_scan",
+        "flows": 90,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "webshell",
+        "flows": 31,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "dns_brute_force",
+        "flows": 689,
+        "alarms": 689,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "host_discovery",
+        "flows": 1008,
+        "alarms": 1007,
+        "recall": 0.9990079365079365,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "online_cracking",
+        "flows": 54,
+        "alarms": 2,
+        "recall": 0.037037037037037035,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "service_scan",
+        "flows": 432,
+        "alarms": 432,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "web_scan",
+        "flows": 60,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "webshell",
+        "flows": 9,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "dns_brute_force",
+        "flows": 814,
+        "alarms": 814,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "dns_exfiltration",
+        "flows": 941,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "host_discovery",
+        "flows": 131076,
+        "alarms": 3418,
+        "recall": 0.0260764747169581,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "online_cracking",
+        "flows": 6,
+        "alarms": 1,
+        "recall": 0.16666666666666666,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "service_scan",
+        "flows": 16363,
+        "alarms": 16363,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "web_scan",
+        "flows": 91,
+        "alarms": 60,
+        "recall": 0.6593406593406593,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "webshell",
+        "flows": 32,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      }
+    ],
+    "seconds": [
+      2.5115838030000077,
+      2.264366016999986,
+      2.46323062700003
+    ],
+    "median": 2.46323062700003,
+    "variant": "RP",
+    "alarms_per_hour": 1,
+    "threshold": 12.185937097042054,
+    "calibration_alarms": 24,
+    "n_fit": 1240242,
+    "n_cal": 424527,
+    "seed": 481,
+    "sha256": "e082f4a56c6cd7260ffb0c4f10e53fabfbfbd97b975917e1d5ae0ab847aab411",
+    "bytes": 1028764,
+    "source_sha256": "d288f6c1e3083ffcbc1dde1fa780dd51bc2ae4b37d4376e052446e5cee9b9452"
+  },
+  "RPprofil": {
+    "rows": 515018,
+    "attacks": 290451,
+    "alarms": 89341,
+    "hours": 23.99942352778382,
+    "fp": 60,
+    "fp_h": 2.5000600506315824,
+    "mean_network": 0.5000120101263165,
+    "fpr": 0.0002671808413524694,
+    "precision": 0.9993284158449088,
+    "recall": 0.3073874767172432,
+    "fixed": 13,
+    "rolling": 16,
+    "detected": 16,
+    "total": 30,
+    "networks": {
+      "siec_01": {
+        "fp": 10,
+        "fp_h": 0.4166766751052637
+      },
+      "siec_04": {
+        "fp": 15,
+        "fp_h": 0.6250150126578956
+      },
+      "siec_05": {
+        "fp": 9,
+        "fp_h": 0.3750090075947373
+      },
+      "siec_07": {
+        "fp": 15,
+        "fp_h": 0.6250150126578956
+      },
+      "siec_08": {
+        "fp": 11,
+        "fp_h": 0.4583443426157901
+      }
+    },
+    "phases": {
+      "dns_brute_force": {
+        "detected": 5,
+        "total": 5
+      },
+      "dns_exfiltration": {
+        "detected": 0,
+        "total": 1
+      },
+      "host_discovery": {
+        "detected": 5,
+        "total": 5
+      },
+      "online_cracking": {
+        "detected": 0,
+        "total": 4
+      },
+      "service_scan": {
+        "detected": 5,
+        "total": 5
+      },
+      "web_scan": {
+        "detected": 1,
+        "total": 5
+      },
+      "webshell": {
+        "detected": 0,
+        "total": 5
+      }
+    },
+    "pairs": [
+      {
+        "network": "siec_01",
+        "phase": "dns_brute_force",
+        "flows": 1192,
+        "alarms": 1192,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "host_discovery",
+        "flows": 32852,
+        "alarms": 13577,
+        "recall": 0.41327773042737126,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "online_cracking",
+        "flows": 38,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_01",
+        "phase": "service_scan",
+        "flows": 9074,
+        "alarms": 9022,
+        "recall": 0.994269340974212,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "web_scan",
+        "flows": 4319,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_01",
+        "phase": "webshell",
+        "flows": 15,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_04",
+        "phase": "dns_brute_force",
+        "flows": 3239,
+        "alarms": 3239,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "host_discovery",
+        "flows": 67547,
+        "alarms": 28872,
+        "recall": 0.4274357114305595,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "service_scan",
+        "flows": 6800,
+        "alarms": 6746,
+        "recall": 0.9920588235294118,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "web_scan",
+        "flows": 9090,
+        "alarms": 130,
+        "recall": 0.014301430143014302,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "webshell",
+        "flows": 20,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "dns_brute_force",
+        "flows": 320,
+        "alarms": 313,
+        "recall": 0.978125,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "host_discovery",
+        "flows": 1045,
+        "alarms": 931,
+        "recall": 0.8909090909090909,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "online_cracking",
+        "flows": 121,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "service_scan",
+        "flows": 3083,
+        "alarms": 3031,
+        "recall": 0.983133311709374,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "web_scan",
+        "flows": 90,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "webshell",
+        "flows": 31,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "dns_brute_force",
+        "flows": 689,
+        "alarms": 688,
+        "recall": 0.9985486211901307,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "host_discovery",
+        "flows": 1008,
+        "alarms": 815,
+        "recall": 0.808531746031746,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "online_cracking",
+        "flows": 54,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "service_scan",
+        "flows": 432,
+        "alarms": 432,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "web_scan",
+        "flows": 60,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "webshell",
+        "flows": 9,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "dns_brute_force",
+        "flows": 814,
+        "alarms": 814,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "dns_exfiltration",
+        "flows": 941,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "host_discovery",
+        "flows": 131076,
+        "alarms": 3208,
+        "recall": 0.024474350758338675,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "online_cracking",
+        "flows": 6,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "service_scan",
+        "flows": 16363,
+        "alarms": 16271,
+        "recall": 0.9943775591272994,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "web_scan",
+        "flows": 91,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "webshell",
+        "flows": 32,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      }
+    ],
+    "seconds": [
+      2.614475590999973,
+      2.6434586500000137,
+      3.259760720000031
+    ],
+    "median": 2.6434586500000137,
+    "variant": "RPprofil",
+    "alarms_per_hour": 2,
+    "threshold": 18.515735636138658,
+    "calibration_alarms": 41,
+    "n_fit": 1240242,
+    "n_cal": 424527,
+    "seed": 481,
+    "sha256": "6350605c347c3771637ead74e923969892db68a45e01a52be451bc08d6068656",
+    "bytes": 1028770,
+    "source_sha256": "d288f6c1e3083ffcbc1dde1fa780dd51bc2ae4b37d4376e052446e5cee9b9452"
+  },
+  "RPprofil1": {
+    "rows": 515018,
+    "attacks": 290451,
+    "alarms": 81714,
+    "hours": 23.99942352778382,
+    "fp": 49,
+    "fp_h": 2.041715708015792,
+    "mean_network": 0.40834314160315843,
+    "fpr": 0.0002181976871045167,
+    "precision": 0.9994003475536628,
+    "recall": 0.28116618637911384,
+    "fixed": 10,
+    "rolling": 10,
+    "detected": 16,
+    "total": 30,
+    "networks": {
+      "siec_01": {
+        "fp": 8,
+        "fp_h": 0.33334134008421096
+      },
+      "siec_04": {
+        "fp": 13,
+        "fp_h": 0.5416796776368428
+      },
+      "siec_05": {
+        "fp": 6,
+        "fp_h": 0.25000600506315823
+      },
+      "siec_07": {
+        "fp": 13,
+        "fp_h": 0.5416796776368428
+      },
+      "siec_08": {
+        "fp": 9,
+        "fp_h": 0.3750090075947373
+      }
+    },
+    "phases": {
+      "dns_brute_force": {
+        "detected": 5,
+        "total": 5
+      },
+      "dns_exfiltration": {
+        "detected": 0,
+        "total": 1
+      },
+      "host_discovery": {
+        "detected": 5,
+        "total": 5
+      },
+      "online_cracking": {
+        "detected": 0,
+        "total": 4
+      },
+      "service_scan": {
+        "detected": 5,
+        "total": 5
+      },
+      "web_scan": {
+        "detected": 1,
+        "total": 5
+      },
+      "webshell": {
+        "detected": 0,
+        "total": 5
+      }
+    },
+    "pairs": [
+      {
+        "network": "siec_01",
+        "phase": "dns_brute_force",
+        "flows": 1192,
+        "alarms": 1192,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "host_discovery",
+        "flows": 32852,
+        "alarms": 8731,
+        "recall": 0.2657676853768416,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "online_cracking",
+        "flows": 38,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_01",
+        "phase": "service_scan",
+        "flows": 9074,
+        "alarms": 9013,
+        "recall": 0.9932774961428257,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "web_scan",
+        "flows": 4319,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_01",
+        "phase": "webshell",
+        "flows": 15,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_04",
+        "phase": "dns_brute_force",
+        "flows": 3239,
+        "alarms": 3238,
+        "recall": 0.9996912627354122,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "host_discovery",
+        "flows": 67547,
+        "alarms": 27204,
+        "recall": 0.40274179460227694,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "service_scan",
+        "flows": 6800,
+        "alarms": 6728,
+        "recall": 0.9894117647058823,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "web_scan",
+        "flows": 9090,
+        "alarms": 130,
+        "recall": 0.014301430143014302,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "webshell",
+        "flows": 20,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "dns_brute_force",
+        "flows": 320,
+        "alarms": 312,
+        "recall": 0.975,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "host_discovery",
+        "flows": 1045,
+        "alarms": 797,
+        "recall": 0.7626794258373206,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "online_cracking",
+        "flows": 121,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "service_scan",
+        "flows": 3083,
+        "alarms": 3025,
+        "recall": 0.9811871553681479,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "web_scan",
+        "flows": 90,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "webshell",
+        "flows": 31,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "dns_brute_force",
+        "flows": 689,
+        "alarms": 688,
+        "recall": 0.9985486211901307,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "host_discovery",
+        "flows": 1008,
+        "alarms": 489,
+        "recall": 0.4851190476190476,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "online_cracking",
+        "flows": 54,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "service_scan",
+        "flows": 432,
+        "alarms": 430,
+        "recall": 0.9953703703703703,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "web_scan",
+        "flows": 60,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "webshell",
+        "flows": 9,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "dns_brute_force",
+        "flows": 814,
+        "alarms": 813,
+        "recall": 0.9987714987714987,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "dns_exfiltration",
+        "flows": 941,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "host_discovery",
+        "flows": 131076,
+        "alarms": 2633,
+        "recall": 0.020087582776404527,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "online_cracking",
+        "flows": 6,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "service_scan",
+        "flows": 16363,
+        "alarms": 16242,
+        "recall": 0.9926052679826438,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "web_scan",
+        "flows": 91,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "webshell",
+        "flows": 32,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      }
+    ],
+    "seconds": [
+      3.152309456000012,
+      2.9804495279999514,
+      2.5728926289999663
+    ],
+    "median": 2.9804495279999514,
+    "variant": "RPprofil",
+    "alarms_per_hour": 1,
+    "threshold": 19.17775359122162,
+    "calibration_alarms": 24,
+    "n_fit": 1240242,
+    "n_cal": 424527,
+    "seed": 481,
+    "sha256": "effa41b6eb916208d6ba5d24226f3dcaa67d002cc75d9473641f3a86a06c2b24",
+    "bytes": 1028770,
+    "source_sha256": "d288f6c1e3083ffcbc1dde1fa780dd51bc2ae4b37d4376e052446e5cee9b9452"
+  },
+  "RPserie": {
+    "rows": 515018,
+    "attacks": 290451,
+    "alarms": 99443,
+    "hours": 23.99942352778382,
+    "fp": 179,
+    "fp_h": 7.4585124843842205,
+    "mean_network": 1.4917024968768442,
+    "fpr": 0.000797089510034867,
+    "precision": 0.9981999738543689,
+    "recall": 0.34175816230620654,
+    "fixed": 59,
+    "rolling": 59,
+    "detected": 23,
+    "total": 30,
+    "networks": {
+      "siec_01": {
+        "fp": 45,
+        "fp_h": 1.8750450379736867
+      },
+      "siec_04": {
+        "fp": 85,
+        "fp_h": 3.5417517383947414
+      },
+      "siec_05": {
+        "fp": 12,
+        "fp_h": 0.5000120101263165
+      },
+      "siec_07": {
+        "fp": 28,
+        "fp_h": 1.1666946902947384
+      },
+      "siec_08": {
+        "fp": 9,
+        "fp_h": 0.3750090075947373
+      }
+    },
+    "phases": {
+      "dns_brute_force": {
+        "detected": 5,
+        "total": 5
+      },
+      "dns_exfiltration": {
+        "detected": 0,
+        "total": 1
+      },
+      "host_discovery": {
+        "detected": 5,
+        "total": 5
+      },
+      "online_cracking": {
+        "detected": 4,
+        "total": 4
+      },
+      "service_scan": {
+        "detected": 5,
+        "total": 5
+      },
+      "web_scan": {
+        "detected": 3,
+        "total": 5
+      },
+      "webshell": {
+        "detected": 1,
+        "total": 5
+      }
+    },
+    "pairs": [
+      {
+        "network": "siec_01",
+        "phase": "dns_brute_force",
+        "flows": 1192,
+        "alarms": 1192,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "host_discovery",
+        "flows": 32852,
+        "alarms": 16907,
+        "recall": 0.5146414221356386,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "online_cracking",
+        "flows": 38,
+        "alarms": 2,
+        "recall": 0.05263157894736842,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "service_scan",
+        "flows": 9074,
+        "alarms": 9074,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "web_scan",
+        "flows": 4319,
+        "alarms": 12,
+        "recall": 0.0027784209307710117,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "webshell",
+        "flows": 15,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_04",
+        "phase": "dns_brute_force",
+        "flows": 3239,
+        "alarms": 3239,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "host_discovery",
+        "flows": 67547,
+        "alarms": 30417,
+        "recall": 0.4503086739603535,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "service_scan",
+        "flows": 6800,
+        "alarms": 6800,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "web_scan",
+        "flows": 9090,
+        "alarms": 4428,
+        "recall": 0.4871287128712871,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "webshell",
+        "flows": 20,
+        "alarms": 5,
+        "recall": 0.25,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "dns_brute_force",
+        "flows": 320,
+        "alarms": 320,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "host_discovery",
+        "flows": 1045,
+        "alarms": 990,
+        "recall": 0.9473684210526315,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "online_cracking",
+        "flows": 121,
+        "alarms": 1,
+        "recall": 0.008264462809917356,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "service_scan",
+        "flows": 3083,
+        "alarms": 3083,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "web_scan",
+        "flows": 90,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "webshell",
+        "flows": 31,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "dns_brute_force",
+        "flows": 689,
+        "alarms": 689,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "host_discovery",
+        "flows": 1008,
+        "alarms": 1007,
+        "recall": 0.9990079365079365,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "online_cracking",
+        "flows": 54,
+        "alarms": 2,
+        "recall": 0.037037037037037035,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "service_scan",
+        "flows": 432,
+        "alarms": 432,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "web_scan",
+        "flows": 60,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "webshell",
+        "flows": 9,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "dns_brute_force",
+        "flows": 814,
+        "alarms": 814,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "dns_exfiltration",
+        "flows": 941,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "host_discovery",
+        "flows": 131076,
+        "alarms": 3426,
+        "recall": 0.026137508010619794,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "online_cracking",
+        "flows": 6,
+        "alarms": 1,
+        "recall": 0.16666666666666666,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "service_scan",
+        "flows": 16363,
+        "alarms": 16363,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "web_scan",
+        "flows": 91,
+        "alarms": 60,
+        "recall": 0.6593406593406593,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "webshell",
+        "flows": 32,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      }
+    ],
+    "seconds": [
+      3.1724129829999583,
+      2.7864973499999905,
+      2.844782032000012
+    ],
+    "median": 2.844782032000012,
+    "series_sha256": "c30f51d980f12d6859b8fa5b3cb8d0f0280f2a5194ef9c14bd63be96c181be5b",
+    "variant": "RP",
+    "alarms_per_hour": 2,
+    "threshold": 12.212486219118114,
+    "calibration_alarms": 42,
+    "n_fit": 1240242,
+    "n_cal": 424527,
+    "seed": 481,
+    "sha256": "5cd923b77207e2714a85d6d572836eb7c755d75307b51f7347aa5a07a36f241c",
+    "bytes": 1028777,
+    "source_sha256": "d288f6c1e3083ffcbc1dde1fa780dd51bc2ae4b37d4376e052446e5cee9b9452"
+  },
+  "RPserie1": {
+    "rows": 515018,
+    "attacks": 290451,
+    "alarms": 99338,
+    "hours": 23.99942352778382,
+    "fp": 79,
+    "fp_h": 3.291745733331583,
+    "mean_network": 0.6583491466663166,
+    "fpr": 0.0003517881077807514,
+    "precision": 0.9992047353480038,
+    "recall": 0.3417409476985791,
+    "fixed": 23,
+    "rolling": 31,
+    "detected": 21,
+    "total": 30,
+    "networks": {
+      "siec_01": {
+        "fp": 23,
+        "fp_h": 0.9583563527421065
+      },
+      "siec_04": {
+        "fp": 15,
+        "fp_h": 0.6250150126578956
+      },
+      "siec_05": {
+        "fp": 8,
+        "fp_h": 0.33334134008421096
+      },
+      "siec_07": {
+        "fp": 26,
+        "fp_h": 1.0833593552736855
+      },
+      "siec_08": {
+        "fp": 7,
+        "fp_h": 0.2916736725736846
+      }
+    },
+    "phases": {
+      "dns_brute_force": {
+        "detected": 5,
+        "total": 5
+      },
+      "dns_exfiltration": {
+        "detected": 0,
+        "total": 1
+      },
+      "host_discovery": {
+        "detected": 5,
+        "total": 5
+      },
+      "online_cracking": {
+        "detected": 2,
+        "total": 4
+      },
+      "service_scan": {
+        "detected": 5,
+        "total": 5
+      },
+      "web_scan": {
+        "detected": 3,
+        "total": 5
+      },
+      "webshell": {
+        "detected": 1,
+        "total": 5
+      }
+    },
+    "pairs": [
+      {
+        "network": "siec_01",
+        "phase": "dns_brute_force",
+        "flows": 1192,
+        "alarms": 1192,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "host_discovery",
+        "flows": 32852,
+        "alarms": 16907,
+        "recall": 0.5146414221356386,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "online_cracking",
+        "flows": 38,
+        "alarms": 2,
+        "recall": 0.05263157894736842,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "service_scan",
+        "flows": 9074,
+        "alarms": 9074,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "web_scan",
+        "flows": 4319,
+        "alarms": 12,
+        "recall": 0.0027784209307710117,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "webshell",
+        "flows": 15,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_04",
+        "phase": "dns_brute_force",
+        "flows": 3239,
+        "alarms": 3239,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "host_discovery",
+        "flows": 67547,
+        "alarms": 30414,
+        "recall": 0.4502642604408782,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "service_scan",
+        "flows": 6800,
+        "alarms": 6800,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "web_scan",
+        "flows": 9090,
+        "alarms": 4428,
+        "recall": 0.4871287128712871,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "webshell",
+        "flows": 20,
+        "alarms": 5,
+        "recall": 0.25,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "dns_brute_force",
+        "flows": 320,
+        "alarms": 320,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "host_discovery",
+        "flows": 1045,
+        "alarms": 990,
+        "recall": 0.9473684210526315,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "online_cracking",
+        "flows": 121,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "service_scan",
+        "flows": 3083,
+        "alarms": 3083,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "web_scan",
+        "flows": 90,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "webshell",
+        "flows": 31,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "dns_brute_force",
+        "flows": 689,
+        "alarms": 689,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "host_discovery",
+        "flows": 1008,
+        "alarms": 1007,
+        "recall": 0.9990079365079365,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "online_cracking",
+        "flows": 54,
+        "alarms": 2,
+        "recall": 0.037037037037037035,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "service_scan",
+        "flows": 432,
+        "alarms": 432,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "web_scan",
+        "flows": 60,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "webshell",
+        "flows": 9,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "dns_brute_force",
+        "flows": 814,
+        "alarms": 814,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "dns_exfiltration",
+        "flows": 941,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "host_discovery",
+        "flows": 131076,
+        "alarms": 3426,
+        "recall": 0.026137508010619794,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "online_cracking",
+        "flows": 6,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "service_scan",
+        "flows": 16363,
+        "alarms": 16363,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "web_scan",
+        "flows": 91,
+        "alarms": 60,
+        "recall": 0.6593406593406593,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "webshell",
+        "flows": 32,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      }
+    ],
+    "seconds": [
+      2.858890941000027,
+      3.1603590060000215,
+      2.7376366080000025
+    ],
+    "median": 2.858890941000027,
+    "series_sha256": "c30f51d980f12d6859b8fa5b3cb8d0f0280f2a5194ef9c14bd63be96c181be5b",
+    "variant": "RP",
+    "alarms_per_hour": 1,
+    "threshold": 12.502010645841672,
+    "calibration_alarms": 24,
+    "n_fit": 1240242,
+    "n_cal": 424527,
+    "seed": 481,
+    "sha256": "b5ad6bf3d2484179ca2f2f09c5f7564b0ca202126560da40eb8a5891dd194761",
+    "bytes": 1028777,
+    "source_sha256": "d288f6c1e3083ffcbc1dde1fa780dd51bc2ae4b37d4376e052446e5cee9b9452"
+  },
+  "GMMmin": {
+    "rows": 515018,
+    "attacks": 290451,
+    "alarms": 263186,
+    "hours": 23.99942352778382,
+    "fp": 104,
+    "fp_h": 4.333437421094742,
+    "mean_network": 0.8666874842189485,
+    "fpr": 0.0004631134583442803,
+    "precision": 0.9996048422028527,
+    "recall": 0.9057706807688732,
+    "fixed": 22,
+    "rolling": 34,
+    "detected": 18,
+    "total": 30,
+    "networks": {
+      "siec_01": {
+        "fp": 28,
+        "fp_h": 1.1666946902947384
+      },
+      "siec_04": {
+        "fp": 17,
+        "fp_h": 0.7083503476789483
+      },
+      "siec_05": {
+        "fp": 11,
+        "fp_h": 0.4583443426157901
+      },
+      "siec_07": {
+        "fp": 35,
+        "fp_h": 1.458368362868423
+      },
+      "siec_08": {
+        "fp": 13,
+        "fp_h": 0.5416796776368428
+      }
+    },
+    "phases": {
+      "dns_brute_force": {
+        "detected": 5,
+        "total": 5
+      },
+      "dns_exfiltration": {
+        "detected": 0,
+        "total": 1
+      },
+      "host_discovery": {
+        "detected": 5,
+        "total": 5
+      },
+      "online_cracking": {
+        "detected": 0,
+        "total": 4
+      },
+      "service_scan": {
+        "detected": 5,
+        "total": 5
+      },
+      "web_scan": {
+        "detected": 3,
+        "total": 5
+      },
+      "webshell": {
+        "detected": 0,
+        "total": 5
+      }
+    },
+    "pairs": [
+      {
+        "network": "siec_01",
+        "phase": "dns_brute_force",
+        "flows": 1192,
+        "alarms": 1192,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "host_discovery",
+        "flows": 32852,
+        "alarms": 32771,
+        "recall": 0.9975343966881772,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "online_cracking",
+        "flows": 38,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_01",
+        "phase": "service_scan",
+        "flows": 9074,
+        "alarms": 9074,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "web_scan",
+        "flows": 4319,
+        "alarms": 12,
+        "recall": 0.0027784209307710117,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "webshell",
+        "flows": 15,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_04",
+        "phase": "dns_brute_force",
+        "flows": 3239,
+        "alarms": 3239,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "host_discovery",
+        "flows": 67547,
+        "alarms": 54897,
+        "recall": 0.8127229928790324,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "service_scan",
+        "flows": 6800,
+        "alarms": 6800,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "web_scan",
+        "flows": 9090,
+        "alarms": 269,
+        "recall": 0.029592959295929592,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "webshell",
+        "flows": 20,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "dns_brute_force",
+        "flows": 320,
+        "alarms": 320,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "host_discovery",
+        "flows": 1045,
+        "alarms": 984,
+        "recall": 0.9416267942583733,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "online_cracking",
+        "flows": 121,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "service_scan",
+        "flows": 3083,
+        "alarms": 3083,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "web_scan",
+        "flows": 90,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "webshell",
+        "flows": 31,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "dns_brute_force",
+        "flows": 689,
+        "alarms": 689,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "host_discovery",
+        "flows": 1008,
+        "alarms": 1007,
+        "recall": 0.9990079365079365,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "online_cracking",
+        "flows": 54,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "service_scan",
+        "flows": 432,
+        "alarms": 432,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "web_scan",
+        "flows": 60,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "webshell",
+        "flows": 9,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "dns_brute_force",
+        "flows": 814,
+        "alarms": 814,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "dns_exfiltration",
+        "flows": 941,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "host_discovery",
+        "flows": 131076,
+        "alarms": 131076,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "online_cracking",
+        "flows": 6,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "service_scan",
+        "flows": 16363,
+        "alarms": 16363,
+        "recall": 1.0,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "web_scan",
+        "flows": 91,
+        "alarms": 60,
+        "recall": 0.6593406593406593,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "webshell",
+        "flows": 32,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      }
+    ],
+    "seconds": [
+      2.6422707670000136,
+      2.596756556999992,
+      2.503615577000005
+    ],
+    "median": 2.596756556999992,
+    "variant": "GMMmin",
+    "alarms_per_hour": 2,
+    "threshold": 68.49861679365553,
+    "calibration_alarms": 48,
+    "n_fit": 1240242,
+    "n_cal": 424527,
+    "seed": 481,
+    "sha256": "d257d8a0406e71f9980040bbf5a32870d85db3cb89f8a24e6b0c358e26d71499",
+    "bytes": 2067275,
+    "source_sha256": "d288f6c1e3083ffcbc1dde1fa780dd51bc2ae4b37d4376e052446e5cee9b9452"
+  },
+  "GMMflow": {
+    "rows": 515018,
+    "attacks": 290451,
+    "alarms": 18779,
+    "hours": 23.99942352778382,
+    "fp": 46,
+    "fp_h": 1.916712705484213,
+    "mean_network": 0.3833425410968426,
+    "fpr": 0.00020483864503689322,
+    "precision": 0.9975504552958091,
+    "recall": 0.06449624893699799,
+    "fixed": 11,
+    "rolling": 12,
+    "detected": 13,
+    "total": 30,
+    "networks": {
+      "siec_01": {
+        "fp": 6,
+        "fp_h": 0.25000600506315823
+      },
+      "siec_04": {
+        "fp": 20,
+        "fp_h": 0.8333533502105274
+      },
+      "siec_05": {
+        "fp": 3,
+        "fp_h": 0.12500300253157912
+      },
+      "siec_07": {
+        "fp": 11,
+        "fp_h": 0.4583443426157901
+      },
+      "siec_08": {
+        "fp": 6,
+        "fp_h": 0.25000600506315823
+      }
+    },
+    "phases": {
+      "dns_brute_force": {
+        "detected": 5,
+        "total": 5
+      },
+      "dns_exfiltration": {
+        "detected": 0,
+        "total": 1
+      },
+      "host_discovery": {
+        "detected": 0,
+        "total": 5
+      },
+      "online_cracking": {
+        "detected": 1,
+        "total": 4
+      },
+      "service_scan": {
+        "detected": 5,
+        "total": 5
+      },
+      "web_scan": {
+        "detected": 1,
+        "total": 5
+      },
+      "webshell": {
+        "detected": 1,
+        "total": 5
+      }
+    },
+    "pairs": [
+      {
+        "network": "siec_01",
+        "phase": "dns_brute_force",
+        "flows": 1192,
+        "alarms": 4,
+        "recall": 0.003355704697986577,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "host_discovery",
+        "flows": 32852,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_01",
+        "phase": "online_cracking",
+        "flows": 38,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_01",
+        "phase": "service_scan",
+        "flows": 9074,
+        "alarms": 48,
+        "recall": 0.005289839100727353,
+        "detected": true
+      },
+      {
+        "network": "siec_01",
+        "phase": "web_scan",
+        "flows": 4319,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_01",
+        "phase": "webshell",
+        "flows": 15,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_04",
+        "phase": "dns_brute_force",
+        "flows": 3239,
+        "alarms": 2894,
+        "recall": 0.8934856437171966,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "host_discovery",
+        "flows": 67547,
+        "alarms": 5,
+        "recall": 7.402253245888048e-05,
+        "detected": false
+      },
+      {
+        "network": "siec_04",
+        "phase": "service_scan",
+        "flows": 6800,
+        "alarms": 5685,
+        "recall": 0.8360294117647059,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "web_scan",
+        "flows": 9090,
+        "alarms": 389,
+        "recall": 0.0427942794279428,
+        "detected": true
+      },
+      {
+        "network": "siec_04",
+        "phase": "webshell",
+        "flows": 20,
+        "alarms": 1,
+        "recall": 0.05,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "dns_brute_force",
+        "flows": 320,
+        "alarms": 43,
+        "recall": 0.134375,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "host_discovery",
+        "flows": 1045,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "online_cracking",
+        "flows": 121,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "service_scan",
+        "flows": 3083,
+        "alarms": 746,
+        "recall": 0.24197210509244244,
+        "detected": true
+      },
+      {
+        "network": "siec_05",
+        "phase": "web_scan",
+        "flows": 90,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_05",
+        "phase": "webshell",
+        "flows": 31,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "dns_brute_force",
+        "flows": 689,
+        "alarms": 458,
+        "recall": 0.6647314949201741,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "host_discovery",
+        "flows": 1008,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "online_cracking",
+        "flows": 54,
+        "alarms": 2,
+        "recall": 0.037037037037037035,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "service_scan",
+        "flows": 432,
+        "alarms": 232,
+        "recall": 0.5370370370370371,
+        "detected": true
+      },
+      {
+        "network": "siec_07",
+        "phase": "web_scan",
+        "flows": 60,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_07",
+        "phase": "webshell",
+        "flows": 9,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "dns_brute_force",
+        "flows": 814,
+        "alarms": 425,
+        "recall": 0.5221130221130221,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "dns_exfiltration",
+        "flows": 941,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "host_discovery",
+        "flows": 131076,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "online_cracking",
+        "flows": 6,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "service_scan",
+        "flows": 16363,
+        "alarms": 7801,
+        "recall": 0.47674631791236327,
+        "detected": true
+      },
+      {
+        "network": "siec_08",
+        "phase": "web_scan",
+        "flows": 91,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      },
+      {
+        "network": "siec_08",
+        "phase": "webshell",
+        "flows": 32,
+        "alarms": 0,
+        "recall": 0.0,
+        "detected": false
+      }
+    ],
+    "seconds": [
+      1.888370056000042,
+      1.7722312230000057,
+      1.746766808000018
+    ],
+    "median": 1.7722312230000057,
+    "variant": "GMMflow",
+    "alarms_per_hour": 2,
+    "threshold": 57.33564692378342,
+    "calibration_alarms": 48,
+    "n_fit": 1240242,
+    "n_cal": 424527,
+    "seed": 481,
+    "sha256": "3146b25035c7d33edc898b36539d304cc39e2461b1312f4b969797a8696dea27",
+    "bytes": 1557270,
+    "source_sha256": "d288f6c1e3083ffcbc1dde1fa780dd51bc2ae4b37d4376e052446e5cee9b9452"
+  }
+}
