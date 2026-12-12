@@ -19,6 +19,7 @@ FILES = (
     "report/pomiary.json",
     "report/algorytm.svg",
     "report/hourly.svg",
+    "report/rp1-flow.svg",
 )
 
 
